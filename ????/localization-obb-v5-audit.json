@@ -1,0 +1,447 @@
+{
+  "lawnstrings": {
+    "summary": {
+      "pairs": 26643,
+      "changed": 26419,
+      "with_cjk": 26353
+    },
+    "issue_counts": {
+      "changed_without_cjk": 1,
+      "inconsistent_same_source": 55,
+      "unchanged_visible_english": 4
+    },
+    "issues": {
+      "unchanged_visible_english": [
+        {
+          "key": "NARRATIVE_SPONGEBOB_22_INTRO_10",
+          "source": "{TIRED:douglas}BYBRCQAgDESrvATmsMjB8MMTpsjaj+kjyg/t5eKGyPAfDQ==",
+          "target": "{TIRED:douglas}BYBRCQAgDESrvATmsMjB8MMTpsjaj+kjyg/t5eKGyPAfDQ=="
+        },
+        {
+          "key": "NARRATIVE_LTE_2025_11_HEROES_4_INTRO_6",
+          "source": "{SAY:zombert}Fowcwavt Fortquite Flpcraft Fptgvsgr",
+          "target": "{SAY:zombert}Fowcwavt Fortquite Flpcraft Fptgvsgr"
+        },
+        {
+          "key": "NARRATIVE_LTE_2026_01_ZCORP_2_INTRO_15",
+          "source": "{NPC_ENTER:zombert}{SAY:zombert}wsg bbg",
+          "target": "{NPC_ENTER:zombert}{SAY:zombert}wsg bbg"
+        },
+        {
+          "key": "NARRATIVE_LTE_2026_03_SPRINGENING_5_INTRO_3",
+          "source": "{SHOUT:captaincamo}WH!==?*?!?",
+          "target": "{SHOUT:captaincamo}WH!==?*?!?"
+        }
+      ],
+      "changed_without_cjk": [
+        {
+          "key": "LOADINGTEXT_TIPS_FAIRYTALE_RFL_4",
+          "source": "mhrm mmm choemse...",
+          "target": "mhrm mmm choemse……"
+        }
+      ],
+      "inconsistent_same_source": [
+        {
+          "source": "Drag a seed packet to the grass!",
+          "targets": [
+            "将卡片拖放到草地上！",
+            "点击并按住豌豆射手卡片"
+          ]
+        },
+        {
+          "source": "Keep using the shovel to make room\r\nfor some Wall-nuts!",
+          "targets": [
+            "一直挖吧，直到你的\r\n草坪上没有植物！",
+            "继续挖，直到\r\n草坪上没有植物！"
+          ]
+        },
+        {
+          "source": "You can't plant on that object.",
+          "targets": [
+            "你不能把植物种在冲浪板上",
+            "你不能把植物种在墓碑上",
+            "该植物不能直接种植在冰块上"
+          ]
+        },
+        {
+          "source": "Plant at least 3 Sunflowers!",
+          "targets": [
+            "至少要种下三棵向日葵",
+            "至少要种下三棵向日葵！"
+          ]
+        },
+        {
+          "source": "CONTINUE",
+          "targets": [
+            "接受",
+            "继续",
+            "返回地图"
+          ]
+        },
+        {
+          "source": "Close",
+          "targets": [
+            "关闭",
+            "近身"
+          ]
+        },
+        {
+          "source": "PLANTS",
+          "targets": [
+            "查看植物",
+            "植物"
+          ]
+        },
+        {
+          "source": "UPGRADES",
+          "targets": [
+            "升级",
+            "强化",
+            "查看强化"
+          ]
+        },
+        {
+          "source": "ZOMBIES",
+          "targets": [
+            "僵尸",
+            "查看僵尸"
+          ]
+        },
+        {
+          "source": "Play",
+          "targets": [
+            "开始游戏",
+            "进入游戏"
+          ]
+        },
+        {
+          "source": "You got a STAR!",
+          "targets": [
+            "你获得了一颗星！",
+            "你获得了所有星星！"
+          ]
+        },
+        {
+          "source": " ",
+          "targets": [
+            " ",
+            "不要离开！新的内容正在下载，很快就会出现在这里。",
+            "是时候为了胜利而种植了！",
+            "欢迎，时间旅行者。",
+            "正在下载……"
+          ]
+        },
+        {
+          "source": "KEEP",
+          "targets": [
+            "保持",
+            "保留"
+          ]
+        },
+        {
+          "source": "Save Our Seeds",
+          "targets": [
+            "保护我方种子",
+            "种子保卫战"
+          ]
+        },
+        {
+          "source": "You got {NUMBER} coins!",
+          "targets": [
+            "你得到了{NUMBER}个金币!",
+            "你获得了 {NUMBER} 金币！"
+          ]
+        },
+        {
+          "source": "Newspaper Zombie",
+          "targets": [
+            "报纸僵尸",
+            "读报僵尸"
+          ]
+        },
+        {
+          "source": "Sweet Potato",
+          "targets": [
+            "地瓜",
+            "甘薯",
+            "甜薯"
+          ]
+        },
+        {
+          "source": "ACCEPT",
+          "targets": [
+            "同意",
+            "接受"
+          ]
+        },
+        {
+          "source": "NEXT LEVEL",
+          "targets": [
+            "下一关",
+            "下一级"
+          ]
+        },
+        {
+          "source": "LET'S ROCK!",
+          "targets": [
+            "开始战斗",
+            "开始战斗！"
+          ]
+        },
+        {
+          "source": "Update is Available",
+          "targets": [
+            "有新的游戏内容更新。",
+            "有更新。"
+          ]
+        },
+        {
+          "source": "BUY NOW",
+          "targets": [
+            "立即解锁",
+            "马上购买"
+          ]
+        },
+        {
+          "source": "Electric Blueberry",
+          "targets": [
+            "电击蓝莓",
+            "电蓝莓",
+            "闪电蓝莓"
+          ]
+        },
+        {
+          "source": "You got {NUMBER} gems!",
+          "targets": [
+            "你得到了{NUMBER}个钻石!",
+            "你获得了 {NUMBER} 宝石！"
+          ]
+        },
+        {
+          "source": "PLAY",
+          "targets": [
+            "开始",
+            "开始游戏"
+          ]
+        },
+        {
+          "source": "Fight Dr. Zomboss!",
+          "targets": [
+            "与僵尸博士战斗！",
+            "对抗僵尸博士！",
+            "挑战僵尸博士！",
+            "攻击僵尸博士！"
+          ]
+        },
+        {
+          "source": "Plant Food",
+          "targets": [
+            "初始能量豆",
+            "能量豆"
+          ]
+        },
+        {
+          "source": "Homing Thistle",
+          "targets": [
+            "导向蓟",
+            "追踪苦菜",
+            "追踪蓟"
+          ]
+        },
+        {
+          "source": "Hypno-shroom",
+          "targets": [
+            "催眠蘑菇",
+            "魅惑菇"
+          ]
+        },
+        {
+          "source": "SURRENDER",
+          "targets": [
+            "投降",
+            "放弃"
+          ]
+        },
+        {
+          "source": "Are you sure?",
+          "targets": [
+            "你确定吗?",
+            "你确定吗？"
+          ]
+        },
+        {
+          "source": "Your plants have grown! Collect your boosted plants in Zen Garden!",
+          "targets": [
+            "你的植物长高了！再浇点水，就能拥有超强植物力量。",
+            "你禅意花园里的植物口渴了。再去浇些水，让它们具备超强植物力量。"
+          ]
+        },
+        {
+          "source": "What's in Treasure Yeti's lunchbox? Defeat him to find out!",
+          "targets": [
+            "宝藏雪人的餐盒里到底藏着什么秘密？打败它一探究竟。",
+            "宝藏雪人的餐盒里装着什么？打败他不就知道了！"
+          ]
+        },
+        {
+          "source": "Starting Sun",
+          "targets": [
+            "初始阳光",
+            "战斗开始初始可使用的阳光"
+          ]
+        },
+        {
+          "source": "Pea-nut",
+          "targets": [
+            "花生墙",
+            "花生射手",
+            "花生豌豆"
+          ]
+        },
+        {
+          "source": "Bonus Seed Slot",
+          "targets": [
+            "可使用植物+1",
+            "奖励卡片槽"
+          ]
+        },
+        {
+          "source": "Sun Bonus",
+          "targets": [
+            "强化初始阳光",
+            "阳光奖励道具"
+          ]
+        },
+        {
+          "source": "Starfruit",
+          "targets": [
+            "星星果",
+            "杨桃"
+          ]
+        },
+        {
+          "source": "Plant Food Bonus",
+          "targets": [
+            "升级能量豆",
+            "能量豆奖励道具"
+          ]
+        },
+        {
+          "source": "Shovel Bonus",
+          "targets": [
+            "嘉奖阳光铲",
+            "铲子奖励"
+          ]
+        },
+        {
+          "source": "Becomes more powerful as it's hurt!",
+          "targets": [
+            "受伤时会变得更强大！",
+            "受到伤害时会变得更强！"
+          ]
+        },
+        {
+          "source": "Wasabi Whip",
+          "targets": [
+            " 炙热山葵",
+            "炙热山葵",
+            "芥末鞭"
+          ]
+        },
+        {
+          "source": "BOOST",
+          "targets": [
+            "加速",
+            "强化道具"
+          ]
+        },
+        {
+          "source": "EA collects data from your device to develop our products and services. If disabled, EA will only collect your device data we need to provide necessary online services. See EAâs Privacy and Cookie Policy for more information. (Changes will be reflected in your next gameplay session.)",
+          "targets": [
+            "游戏的使用数据分享功能已经关闭除了你直接提供给拓维的数据之外，拓维还会为了改善给您的产品和服务来收集特定的信息。通过软件升级，动态调整的内容，产品支持，以及与您的沟通来改善您使用拓维产品和服务时的体验。这些数据不会与任何第三方共享，也不会用来确认您的身份。当你关闭数据分享时，除了匿名的信息，拓维仍会继续收集一些合理的信息来保证产品和服务的运行。开启使用数据分享？",
+            "除了你直接提供给拓维的信息，拓维同时收集其他部分信息用于改善产品和服务，协助软件升级，动态内容和产品支持。这些信息不会以能够识别你的方式与第三方共享。"
+          ]
+        },
+        {
+          "source": "Survive the zombie attack",
+          "targets": [
+            "成功抵挡僵尸入侵",
+            "成功抵挡僵尸的入侵。"
+          ]
+        },
+        {
+          "source": "Survive the zombie attack with the given plants",
+          "targets": [
+            "使用选定的植物抵挡僵尸的进攻",
+            "成功抵抗大波僵尸入侵。"
+          ]
+        },
+        {
+          "source": "UNLOCK",
+          "targets": [
+            "继续收集",
+            "解锁"
+          ]
+        },
+        {
+          "source": "Opens up another pot to plant sprouts and earn sweet loot and boosts!",
+          "targets": [
+            "将种子拖放到一个花盆里种植下去，可以收获很赞的战利品和强化道具！",
+            "打开另一个花盆来种植幼苗并获得丰富的奖励！"
+          ]
+        },
+        {
+          "source": "Purchase Empty Slot?",
+          "targets": [
+            "想要购买空置的花盆卡槽？",
+            "购买空闲的位置？"
+          ]
+        },
+        {
+          "source": "Extra Seed Slot",
+          "targets": [
+            "可使用植物+1",
+            "额外卡片槽"
+          ]
+        },
+        {
+          "source": "Vasebreaker Intro",
+          "targets": [
+            "新手挑战",
+            "新手挑战：第一关"
+          ]
+        },
+        {
+          "source": "Ready...",
+          "targets": [
+            "准备…",
+            "好…"
+          ]
+        },
+        {
+          "source": "Set...",
+          "targets": [
+            "准备…",
+            "开始…"
+          ]
+        },
+        {
+          "source": "+31 Levels!\r\n+1 Endless Zone!\r\n+5 Plants!\r\n+1 Boss Battle!",
+          "targets": [
+            "+31关卡\r\n+1无限区域！\r\n+5植物\r\n+1头目战！",
+            "25个全新关卡！\r\n大量全新植物！\r\n大量全新探险僵尸！",
+            "31级关卡！\r\n1个无尽模式区域！\r\n5个植物！\r\n1场Boss战！",
+            "39个全新关卡！\r\n大量全新植物！\r\n大量全新沙滩僵尸！"
+          ]
+        },
+        {
+          "source": "Would you like to purchase a Security Gourd to push zombies back and add 30 seconds?",
+          "targets": [
+            "您是否要购买安全葫芦来将僵尸推回原处并增加30秒？",
+            "是否购买一个安保葫芦，将僵尸击退并增加30秒？"
+          ]
+        }
+      ]
+    }
+  }
+}

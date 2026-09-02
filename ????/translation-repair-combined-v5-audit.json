@@ -1,0 +1,13 @@
+{
+  "values": 1533,
+  "issue_counts": {
+    "marker_artifact": 0,
+    "possessive_seconds": 0,
+    "unsafe_tokens": 0
+  },
+  "issues": {
+    "marker_artifact": [],
+    "possessive_seconds": [],
+    "unsafe_tokens": []
+  }
+}

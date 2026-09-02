@@ -1,0 +1,54 @@
+# Release payloads and game data are stored outside Git.
+*.apk
+*.apks
+*.idsig
+*.obb
+*.rton
+*.zip
+*.7z
+*.tar
+*.gz
+
+# Native/build artifacts and bundled toolchains.
+*.so
+*.dex
+*.jar
+*.exe
+*.dll
+*.pyd
+*.pyc
+*.class
+__pycache__/
+工具/
+本机部署服务/tools/
+本机部署服务/downloads/
+本机部署服务/release/
+本机部署服务/*.log
+本机部署服务/*.pid
+本机部署服务/upload-*
+
+# Generated reverse-engineering workspaces and reports.
+本地开发/boost-settings-v2/apktool/
+本地开发/boost-settings-v2/analysis/
+本地开发/boost-settings-v2/output/
+本地开发/boost-settings-v2/scripts/vendor/
+本地开发/boost-settings-v2/third_party/
+
+# Large resources, backups, and machine-local state.
+APK/
+OBB/
+CDN/
+压缩包/
+独立汉化资源/
+设备备份/
+Boost模式切换/APK/
+Boost模式切换/device.txt
+
+# Local editor and OS metadata.
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+*.tmp
+*.bak
+

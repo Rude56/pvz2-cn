@@ -1,0 +1,437 @@
+{
+  "source": "C:\\Users\\bgColorGray\\Desktop\\PvZ2-RFL-device-backup-20260901-2030\\Android-data\\com.ea.game.pvz2_rfl\\files\\No_Backup\\CDN.1.4.2",
+  "files_scanned": 100,
+  "files_changed": 70,
+  "fields_changed": 467,
+  "source_bytes_changed_files": 1224449,
+  "output_bytes_changed_files": 1223692,
+  "remaining_visible_english": 0,
+  "remaining": [],
+  "files": [
+    {
+      "path": "levels/event/feature/challenges/challenge108.rton",
+      "fields": 15,
+      "source_sha256": "dd30af0f12ad7d7f6ada5ccf9e5625c5bdab7cc2971232781dfc4eae22680a91",
+      "output_sha256": "fca66cc74e8164a415a251a296f2e8db5b47c079785906a7cc25a1164116ae3b"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge109.rton",
+      "fields": 17,
+      "source_sha256": "b868dd8d2923deea7467f8c5a5ec102f52e88ca9c40fbe68ccc5aa8fa77b938d",
+      "output_sha256": "40be65e4d23de502fb8e884121d4a73b054d2b001b94b853643536f2687d65f0"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge111.rton",
+      "fields": 16,
+      "source_sha256": "e9dd70173086ca483910095376bcd05d6ea14214ee1aec046e8112288ec58ece",
+      "output_sha256": "78486cad3e294ad7219848da5402997535de2017c6103775d33f2fa7e3ff304a"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge112.rton",
+      "fields": 18,
+      "source_sha256": "a1087836697b74966ab9112ad9bfe77610e37eb6cdf34f6b1c4b781ea194e602",
+      "output_sha256": "0ebd18927bbf5a23a1ad9f2acd804dfbf275eaa5b5dce883a9d4ae140ea32b40"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge114.rton",
+      "fields": 4,
+      "source_sha256": "1c4a9c014300ff913f3c5c396dc78dd7302203f3f062b490b861425903fd64b5",
+      "output_sha256": "eb2548ffc3d6128fe5e3584e39c2299fa0fb529a0ea8fd5d08c930cd3b3edd74"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge115.rton",
+      "fields": 4,
+      "source_sha256": "3077fc679b961b7304d164aad838d2ec17e21fb613c5edb6861714b4472388a8",
+      "output_sha256": "e3b2f279e8d9d1e753952a232da403edb066c252d2e043783cee2949678625d8"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge117.rton",
+      "fields": 44,
+      "source_sha256": "33114855e307afd7805931699656fc610fb5ff981da8462519f870390d562a04",
+      "output_sha256": "72f26a28b067c801900081e3b607f6add07221568f55a5d533cd97333df3a48f"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge118.rton",
+      "fields": 10,
+      "source_sha256": "81409584ba11b0585a71d725d79d99d700842e893eee6c6c170dd1d146d9dcb4",
+      "output_sha256": "4a7add213cd0bfb22ec396a0a5d19136d49d45f423c77ee99205f08fcb2b4d49"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge120.rton",
+      "fields": 4,
+      "source_sha256": "d0253a2060ddf333461929d8dbdde43e9a353d34f2c51d9bf187fe265a3ae847",
+      "output_sha256": "b186c80aade606eee25e2caa25f5de2900abfed30b57b9ec65cd5bc6074b11e1"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge121.rton",
+      "fields": 19,
+      "source_sha256": "ce707b52a5a58606e63e90e861e7f29bfc37c28d83e4b3fae6c1f79388166e51",
+      "output_sha256": "5740e041e13d9148912a05726436d5900e55fa713ee4c9234da3e23649fabe33"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge122.rton",
+      "fields": 8,
+      "source_sha256": "358355951705c746d8bf2c5e00b970c59166906b2fe2be53faebe2d9bfb3ad58",
+      "output_sha256": "e3e2fdbef42ea34821163c219b42791d0b68684b92dc34887fdf72452ab75701"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge123.rton",
+      "fields": 27,
+      "source_sha256": "351775f6a15f5ee877020eed9fd66e3c66a422344ad12d0fea8a320823e8be3e",
+      "output_sha256": "c49b9e4c24516bec016abeee5a2cbc2646247d6e049c79c710368bafd497af54"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge124.rton",
+      "fields": 5,
+      "source_sha256": "c4127738b7bdc611219130c1a6ff1ebfd85aeff108fd015c765ed057431580d3",
+      "output_sha256": "54ed4a86f546523f4f91fa6be545118873c35f89393271567ebfa416f477e8ab"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge125.rton",
+      "fields": 13,
+      "source_sha256": "a9c1d8eb21c68328697c2bd24f5ef425e89376aa8d49e8594a35c64c31c313a7",
+      "output_sha256": "8d1afdadcb9b644cf483638e178162368d8da23bc18eae6646577f21d44ff78d"
+    },
+    {
+      "path": "levels/event/feature/challenges/challenge126.rton",
+      "fields": 16,
+      "source_sha256": "4baa44fd494f2874f46bac118f66fcdb6da01e188b59d5612b9c5169c5838457",
+      "output_sha256": "ed900bfbf8c399bd6f35257b6fe2f89a30dce9ae27a7cc11f7385a9669d1214e"
+    },
+    {
+      "path": "levels/event/feature/holidayevents25/childrens/lte_childrens_006.rton",
+      "fields": 5,
+      "source_sha256": "8a8aa9fc1df4e048d0af23f00c46f64b32cb94990047bf0dcd3028231485565c",
+      "output_sha256": "3c34234ec82fd3304f532dd73d1f404cc8564f751a75d981d1fe25914f89da80"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_002.rton",
+      "fields": 1,
+      "source_sha256": "5d841a4097d653e80a346deeae8eb83b10bd3f090925547b9316b401e19d39ca",
+      "output_sha256": "a93bbf907d01aa459a27661354193efd441c5788dd32ff0994ca81ec60991db5"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_003.rton",
+      "fields": 4,
+      "source_sha256": "bd2ac2738a3cab4e3f64d9154d2a8afad9e83330442b9c5b27c5f4db238bbe24",
+      "output_sha256": "b87b4074bd9a71d1d54cc98a3f01197e547fc40f31d741566821afeef176f20f"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_004.rton",
+      "fields": 14,
+      "source_sha256": "4f7998bbcfb219071c83fe5df19801b3d33c423223103b1a8a7ff0bc213ed751",
+      "output_sha256": "9a623406017e34fd1aec515100ff54405fe9a8ee3729772521545489b89e3927"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_005.rton",
+      "fields": 2,
+      "source_sha256": "da630d30124a7d1bd0f467c71c16b69d83e8ba5ccdca8037faadf1daf537f769",
+      "output_sha256": "a0e2bd203d57862e491a32eab86979b4131834751831aa60be4024a254b8facf"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_006.rton",
+      "fields": 3,
+      "source_sha256": "be3dd0fa10fc3f7f668cdae73ce2fde549dc6f7c55e190a0324faa7bf4841d7d",
+      "output_sha256": "7ef0da798d92fc4bfe4e0258af06d7f3556ae6fc4be43cd7cc2132c898b5fe4b"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_008.rton",
+      "fields": 3,
+      "source_sha256": "25a495ca5cd7eac0c8d7c961057d4ae5b5abdafe072b413593a2d870e1b42895",
+      "output_sha256": "470100130429ad6fef2250c5556fdc32501bc3cf37e112bdff185179e5d06c89"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_009.rton",
+      "fields": 1,
+      "source_sha256": "78e4b6e3729642706faff768519e7668808396cb450f68baa3c55d0a674d7a2f",
+      "output_sha256": "4036f7753a7f09b12661cdc9d61627b792b2cc3a2948f5a11acf39476eda880b"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/bigbrainz/lte_bigbrainz_010.rton",
+      "fields": 2,
+      "source_sha256": "ec23c3515b155f69c82151defa03be78d24d5db0e859fd3c2d8bc0ac70d6c794",
+      "output_sha256": "2a4cd690d7b97ae2163dc5ebfb3dbd65c63c073bbffb149bb867f534c6c4584c"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_001.rton",
+      "fields": 3,
+      "source_sha256": "57a14de779ea7c413236b64d9e10a72dada7af512fe5b89ba30963a785dcf511",
+      "output_sha256": "8d4375c3c7182415c4aa638125fdb1432a5f37f1f09826b34e5f619db5f9235d"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_002.rton",
+      "fields": 2,
+      "source_sha256": "1000937d8b326b7934a439b395e8061d601480e085cc3f88fb0a000711f9a32c",
+      "output_sha256": "5129e839be8ff4e908d8eb46d5cb0152203947cc76a584130bbef3608ac55c32"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_003.rton",
+      "fields": 7,
+      "source_sha256": "439fe849894b9cc1de00b0d73583d144a15c390e4fd5f0e94313434ca8c206f3",
+      "output_sha256": "95aa03d5bcce9dc58da7cae29cefe3346c0a5647d5ae455b2e8e94bd9555b733"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_004.rton",
+      "fields": 2,
+      "source_sha256": "6a6101fccf83b7423de7ef4c2e3d32561bf14a017f7412421b544de1c4d46f52",
+      "output_sha256": "6b2c68212e47d63d87171c217cd57dcb8f8151cfd9da4a8c864411b251153e4f"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_005.rton",
+      "fields": 11,
+      "source_sha256": "cdde663b86045469bc154ea092345f1cca311fc0f8353f07ded699a9a86305aa",
+      "output_sha256": "c905dcf79d534c5afda80aa5c8c3dabf861afcb2ace021b97f3fb4a30b4ea257"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_006.rton",
+      "fields": 4,
+      "source_sha256": "0fdcfb5c0a1f4fd71dfacf1b5bbb930db93bec4f3e7e639d43abc9dba7af1843",
+      "output_sha256": "19cb3bd4b43dd02eba0c77fce62bf730f479401a5f93dba322ca936127c92216"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_007.rton",
+      "fields": 2,
+      "source_sha256": "221ddb277a97594b2f9e6fc59dde827bb38208ae9c62c91d9b28f90646463d51",
+      "output_sha256": "03ed2c60ff87e86b98047b6b60f03d6de5a6b3c2cff8496ad35ef5c3792999be"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_008.rton",
+      "fields": 6,
+      "source_sha256": "64f4a2197f8e5874d9a7bad8b6a4d3f5f0408f2eb2481dbc0a913434aac078ff",
+      "output_sha256": "926f218593897c1fa0dde68aa9c18481733823efb1e6cc0eaf4b502ed5c47341"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_009.rton",
+      "fields": 3,
+      "source_sha256": "4c4f531fb5e798f1d089dc4721af2734b1b84a52f2ca5821dc9866e476bba998",
+      "output_sha256": "1a3d091b07bdcf4c97f86a3d89141e93614779e6bac4b5ad1cb64d4965b4fd47"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_010.rton",
+      "fields": 11,
+      "source_sha256": "9576a0d660428ff42f41bf8ba7bba7c7d3405f34440308d7498582fbab2d2a78",
+      "output_sha256": "6267efc84dfd0d65cac456dbb99f3e8ef36a1f09c653cebfa94676a7727ba4ad"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_011.rton",
+      "fields": 10,
+      "source_sha256": "669c6e96279cd227d0b446b8f693ddaad1a4c010dd76ee899351b4faca4b36a9",
+      "output_sha256": "088d8bae53a04ef0352dbcf5bab4c6b403504057fdd78d1d448418879179ed01"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/birthdayz/lte_birthdayz_012.rton",
+      "fields": 7,
+      "source_sha256": "21510a4a8d11f52497efcb93fe1df1d3528353bd297ef8992920d06602f53a71",
+      "output_sha256": "b837fa0f459cfcc390650209557375656b27eba639b89904cbd0e6354765b843"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/childrens/lte_childrens_001.rton",
+      "fields": 1,
+      "source_sha256": "688d201617cbc9ed42aba16a7691bccba73fde6ab326c559e50467d9aeeebdbb",
+      "output_sha256": "75a200cf3bb288c35db58b719491212fae32d4bfc6a623f6f49f7e2fdd9050e9"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/childrens/lte_childrens_004.rton",
+      "fields": 3,
+      "source_sha256": "fa120683f2adc8f45bc88d89e52d2fb2fa125407eb478b65f006294c6a839260",
+      "output_sha256": "3c04afad66840fe74c6e64b52c85b1763705e8ee82bfb97fa6c31a8d44b98738"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/childrens/lte_childrens_005.rton",
+      "fields": 2,
+      "source_sha256": "92b6a1754936efe93441debdda1f2859e4c54b065aa025b5be5acfbba3d29031",
+      "output_sha256": "fd4304f6094563e2e26267d1c2bb2f84dfd004578d2ebfa9f70893da31f6791e"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/childrens/lte_childrens_007.rton",
+      "fields": 4,
+      "source_sha256": "ccd1c1aa6918e511474bc1eeed35799eab3fe4ae02a9e24008ac71c0e14b952c",
+      "output_sha256": "3f76f0213de8cd3c67b7f5a574fc90cfc857817137683e3cec379b1fd22d5dfa"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/childrens/lte_childrens_010.rton",
+      "fields": 14,
+      "source_sha256": "ba213d36b97fe0152e8e29a082fd499decd8d8cae6c0ac07ab1bf48f9c83f555",
+      "output_sha256": "a45094b5ae131043cd7d31162cb5127c659394166d68f162a4ef17597b49d5c7"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_002.rton",
+      "fields": 4,
+      "source_sha256": "43178aadd7cde1c1bb21ad820603111b323f043174a4e21ce10bbd39710e416b",
+      "output_sha256": "5894a404f57d63557b8630c7cbdc11054cae353d1b1b2b6ab9fb369d3bd7107b"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_003.rton",
+      "fields": 5,
+      "source_sha256": "7b466731eb0a63186a9f5364781b3201a0f376fd89c555df4891fa507c0c6dfa",
+      "output_sha256": "2bf10a5ef2064c40050f57e2fa20c16a4a0a7698136a6778e4c980ac41eabe34"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_004.rton",
+      "fields": 4,
+      "source_sha256": "a4431a49eb7313007497baec79c74af562d6a801931ff73fbbea2882a1ce34da",
+      "output_sha256": "03ba5931843d1c75e04689aa8f19381a54235453684823fcd13373aec932d957"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_005.rton",
+      "fields": 6,
+      "source_sha256": "d594faedfd73b337ac2b098c379875c3f9f1619282a1c8960745532402b3b99f",
+      "output_sha256": "280f7bb03cbeb5e8e982f52021a306517ccc754d3fc9c56e6964373591160371"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_006.rton",
+      "fields": 2,
+      "source_sha256": "80003c936db1ae8b53345cc7e76dcebbfe80e1bbfdb93a70b3355603952659c2",
+      "output_sha256": "c7dad433ab1ca6e833915451eb22c476e0660882115e1a0a162fdfc02dcc42d0"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_007.rton",
+      "fields": 2,
+      "source_sha256": "d4d9a1c1001dbc47fcf1deba57efb0ffa953ae8d6be544930d5d9c72e0c3aad1",
+      "output_sha256": "9a59eb4b949f6db2853263b050a9d47d9f2b9d133ae039e5588a9bd15bed95b6"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_008.rton",
+      "fields": 1,
+      "source_sha256": "90fdf2ca0195b2f32947905eebc439ccf7e373a7d6b9ea664a5cf0e9e6530fdc",
+      "output_sha256": "bcb7bcc8cc959d1b810b0c8c0a2642225656685413e28c8390418ef3722fb6fc"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_009.rton",
+      "fields": 6,
+      "source_sha256": "288a13b6534256408b26ff46c092e105e4d071cde536e81cb35600d0e0e2f62d",
+      "output_sha256": "c6d4faed868264b2ce35a61c40c4b34456b8b963dd929c73f3698b236a9e2a46"
+    },
+    {
+      "path": "levels/event/feature/holidayevents26/summernights/lte_summernights_010.rton",
+      "fields": 14,
+      "source_sha256": "0a465f62258cb8552fab2b08643d260daa8cf26d0cff4603879e3ba01d111acb",
+      "output_sha256": "8535b05d1f4ed6417e6edb2b2707ce2bcfbf0250c9b4222a8efc9e0ab69effb8"
+    },
+    {
+      "path": "levels/lod/holidayevents21/halloween21/lod_halloween_088.rton",
+      "fields": 2,
+      "source_sha256": "96923e56fb9981632f8816d1700ee1b31cb239dadf838e31c947c31c684c2a15",
+      "output_sha256": "b0e65dc4a8c501c117c044677f70c340c25191a1c29d1ce81caad142439743ff"
+    },
+    {
+      "path": "levels/lod/holidayevents21/halloween21/lod_halloween_177.rton",
+      "fields": 2,
+      "source_sha256": "e9ce7ba12056d8949d56bb58f795816103049aed385328dbca1112a18ec31a2b",
+      "output_sha256": "548ddd0c87e7749f3ea485aeabfb4c0b8d805338e18da93c5e3151ff3f4c91a0"
+    },
+    {
+      "path": "levels/lod/holidayevents21/halloween21/lod_halloween_294.rton",
+      "fields": 2,
+      "source_sha256": "55215a38afb2defd215a1eca03645b99581ee42c8bbf4cbd30844a84ce5c9959",
+      "output_sha256": "44139ef07bd757bc2e86b182ddd63150ea4c27af4569e3f97ab30f0f25ca0527"
+    },
+    {
+      "path": "levels/lod/holidayevents26/bigbrainz/lod_bigbrainz_001.rton",
+      "fields": 2,
+      "source_sha256": "d06cf1f1a19caa33ac85d60a21a9c8c093abd3b757e3c542c6cef94f37020789",
+      "output_sha256": "7a23569f3a740bfa8e5f0cce066e8f10bceecd1c20c737ed89e7a596734e439b"
+    },
+    {
+      "path": "levels/lod/holidayevents26/bigbrainz/lod_bigbrainz_005.rton",
+      "fields": 2,
+      "source_sha256": "d2b093afd00d942339ccb164c8449f08cc24f09460c1fc001f110e6171a3c09b",
+      "output_sha256": "1796561af8f6fb216d6630d8376e90017a7232197ef2b571deae3a9cb2f3ffe8"
+    },
+    {
+      "path": "levels/lod/holidayevents26/birthdayz/lod_birthdayz_001.rton",
+      "fields": 2,
+      "source_sha256": "2ff0b99df843e3c269626b57023b14c068a9873d9b5f0b8fedaecb8bbddef77e",
+      "output_sha256": "4970bfc29a0476a5fc76bb4549115217a63651204b26f8b378489c36186c921a"
+    },
+    {
+      "path": "levels/lod/holidayevents26/birthdayz/lod_birthdayz_002.rton",
+      "fields": 3,
+      "source_sha256": "5cc2eefac31b0673f4ff1d58f4f19087800511bc72dde0f4791f4fde44ff909e",
+      "output_sha256": "ca688b97dfa5b848025162567789c079deb0c1ba5a1daf0919c9a768e1405021"
+    },
+    {
+      "path": "levels/lod/holidayevents26/birthdayz/lod_birthdayz_003.rton",
+      "fields": 2,
+      "source_sha256": "8e19adb627342175fcf7baec4dfadc309b56aba55f2640a126cd135c50ee1f5c",
+      "output_sha256": "4bd4e944272e58d1dee101a69f14157f603cbb8bf4b2a9107b147a047ffda442"
+    },
+    {
+      "path": "levels/lod/holidayevents26/birthdayz/lod_birthdayz_004.rton",
+      "fields": 2,
+      "source_sha256": "c4fd6316c1bf957dba8ba245ac08a3c0730f61ef1451dc7df33865483780ccb2",
+      "output_sha256": "d8599e317f66dedb72b895ff8e5aeb97847f99f2521068fe0e96d222aae50488"
+    },
+    {
+      "path": "levels/lod/holidayevents26/birthdayz/lod_birthdayz_005.rton",
+      "fields": 5,
+      "source_sha256": "7bcc1cc3f9e3c17147cc1a1b7dc27ff693a9a53b88fa8d6d734ff190ecfcf386",
+      "output_sha256": "3ae7823fb911418fa00cce6108351bc0bebca9f4bed745fb4e4d95dbb7015c19"
+    },
+    {
+      "path": "levels/lod/holidayevents26/childrens/lod_childrens_001.rton",
+      "fields": 2,
+      "source_sha256": "802119b98b6ede31c19707dabb866bad0bb0e423c136e7f5457579496bcb7c94",
+      "output_sha256": "c75fb691cfcb68955488abb51b330cd65a1917ef4743b41ecdbe686b8c4e798c"
+    },
+    {
+      "path": "levels/lod/holidayevents26/childrens/lod_childrens_002.rton",
+      "fields": 20,
+      "source_sha256": "55cf7ff2c25c0098f834e471c7b14c21cf4fe9b40ed50be51d5b1e9de7c95ed2",
+      "output_sha256": "2fb6ef8c230dcda9e5afe66ac85f58e1c93eef1b5a5343ec5d6ef7c59fc44fe0"
+    },
+    {
+      "path": "levels/lod/holidayevents26/childrens/lod_childrens_004.rton",
+      "fields": 1,
+      "source_sha256": "931bdd7d5b1d32b8b04b1c1ec2f86d4a0e9605b4dafcb3a8e63e6e01d8459f12",
+      "output_sha256": "e3f710b8dd2883c17dd6ffc1f2d3382b63c5fc003ed3940ffc0e813672e1f662"
+    },
+    {
+      "path": "levels/lod/holidayevents26/childrens/lod_childrens_005.rton",
+      "fields": 3,
+      "source_sha256": "48ae1e91b6ba67df96b712350a5e17aa94128a531479c8124e7793e0c2ccc3d6",
+      "output_sha256": "ca561666fb7243ee628052e0ee8bf8fca48ba05a413fa98c6e54ec6e6a2548dc"
+    },
+    {
+      "path": "levels/lod/holidayevents26/summernights/lod_summernights_001.rton",
+      "fields": 10,
+      "source_sha256": "3755aeea503a28dd67df592f3c3c3eacc699957d07e9d594aa77973b8efbc737",
+      "output_sha256": "cb9f0955dbc23afbeb4a4297520a5ed2ee842212d7d1d861ca03ddaab8643e77"
+    },
+    {
+      "path": "levels/lod/holidayevents26/summernights/lod_summernights_002.rton",
+      "fields": 5,
+      "source_sha256": "20e8885fa581b50571810ff193e22cc91bc86d9b1ccd306d840272ade736c198",
+      "output_sha256": "4375df8866399413d4b528141f2ecbc046da0eccfc6eac4299c8a8748fc741dc"
+    },
+    {
+      "path": "levels/lod/holidayevents26/summernights/lod_summernights_003.rton",
+      "fields": 6,
+      "source_sha256": "82bacf90deffed9fe79549fcfe6fb1ef410ed3cb575c0a2b773dd7d139ca41ba",
+      "output_sha256": "ad81343b2a89408febc2e8ac230fe2e0189e921b672edb52422b83bae043c480"
+    },
+    {
+      "path": "levels/lod/holidayevents26/summernights/lod_summernights_004.rton",
+      "fields": 2,
+      "source_sha256": "a9fee309ae049907b960ca225222bd6dcb43eda3f8b3e3f5c047b4bd9d70f020",
+      "output_sha256": "39a6d7c0f71e5ed2a18e87494cf5a988800ee276d27a0d2344ee24a6ea09df1b"
+    },
+    {
+      "path": "levels/lod/holidayevents26/summernights/lod_summernights_005.rton",
+      "fields": 2,
+      "source_sha256": "2e25802b3e632f997652fbe13d644d74abdabd7387da11cf6a3b443f143a9055",
+      "output_sha256": "084cde41b61b8740452fbf4216bed5cd3d572e8898510a0202bfcada72c3169c"
+    },
+    {
+      "path": "products.rton",
+      "fields": 1,
+      "source_sha256": "4636489a93b511a32b9aece5a1b63b4e4c04af9e5dde4cad3c9a8a5b65ffa481",
+      "output_sha256": "a5aad207ea4b7f31a47fb5330defa951c75db8aaf890add0a1c43631119b59f9"
+    }
+  ],
+  "lawnstrings": {
+    "path": "LawnStrings-en-us.rton",
+    "size": 2804353,
+    "sha256": "3e751e5d668700a83bd1d7cfdf6a73d7279998cffc9931c9b17ca2d4a49ee1f0"
+  }
+}
