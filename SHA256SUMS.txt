@@ -1,5 +1,2 @@
 096a6e9812f9685594f525c4c14d59b03f45348bdbe997739ca9a4fd06e0b06e  PvZ2-Reflourished-1.4.2-github-release.apk
-f13498fab2aaeb143efe9efb0bc15311c70c0444d4e3537a266fd3a6b3bef880  本地开发/boost-settings-v2/output/plant-boost-coverage/OBB/com.ea.game.pvz2_rfl/main.675.com.ea.game.pvz2_rfl.obb
-39e13d987846db301a1671ef3c310853c7e432934d8550c647d01457d3320dae  压缩包/PvZ2-Reflourished-1.4.2-zh-cn-CDN-v7.zip
-3e751e5d668700a83bd1d7cfdf6a73d7279998cffc9931c9b17ca2d4a49ee1f0  独立汉化资源/LawnStrings-en-us.zh-cn.cdn.v5.full.rton
-d9e81e854345b3f82f6430d1f5560090b7bc2200a47693e305a4013fb9204443  独立汉化资源/LawnStrings-en-us.zh-cn.obb.v5.full.rton
+f13498fab2aaeb143efe9efb0bc15311c70c0444d4e3537a266fd3a6b3bef880  main.675.com.ea.game.pvz2_rfl.obb
